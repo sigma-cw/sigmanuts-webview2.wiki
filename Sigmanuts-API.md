@@ -163,7 +163,7 @@ The full JSON schema for the event is
 ## Superchat Event
 
 The listener for superchat messages is `superchat-latest`.
-Superchats have a lot of interest information in them, specifically `colors` and `tier`.
+Superchats have a lot of interesting information in them, specifically `colors` and `tier`.
 Tiers go from `1000` to `7000` based on the superchat color, and `colors` just list primary and secondary colors used in superchat messages.
 
 The full JSON schema for the event is
@@ -193,8 +193,8 @@ The full JSON schema for the event is
 
 ## Sticker Event
 
-The listener for superchat messages is `sticker-latest`.
-Stickers, just like superchats, have a lot of interest information in them, specifically `colors` and `tier`.
+The listener for sticker messages is `sticker-latest`.
+Stickers, just like superchats, have a lot of interesting information in them, specifically `colors` and `tier`.
 Tiers go from `1000` to `7000` based on the sticker color, and `colors` just list primary and secondary colors used in sticker messages.
 
 The full JSON schema for the event is
