@@ -4,7 +4,7 @@ This page will go over some technical parts of the app.
 
 Sigmanuts is a .NET Core 3.1 app, build with WebView WPF. We will call the frontend simply Sigmanuts, and the backend Sigmanuts API. Let's talk about the frontend first.
 
-## Sigmanuts Frontend
+## Sigmanuts
 
 In the frontend, the app is running two WebView2 instances - YouTube chat in the background, and the user interface of the app in the foreground. Switching to either Chat or Login tabs will bring up the background WebView2 instance, and switching away from those tabs bring the app user interface back. Both of these WebView2 instances are running together at all times.
 
