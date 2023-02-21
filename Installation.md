@@ -1,5 +1,7 @@
 Installation is very easy. Sigmanuts is a .NET Core 3.1 app, and so requires the .NET Core 3.1 SDK unless you are downloading the standalone version of the app. Sigmanuts also uses WebView2 for most of its interface, and so requires those runtimes (they come preinstalled on latest versions of Windows 10 and Windows 11).
 
+This app **should be running during your streams.**
+
 There are multiple ways you can run this app.
 
 System requirements:
