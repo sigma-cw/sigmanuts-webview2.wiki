@@ -221,3 +221,17 @@ The full JSON schema for the event is
     }
 }
 ```
+
+## Youtube Basic
+
+This one is a bit special. It doesn't have any special purpose, it just sends the raw HTML of the DOM Mutation. You can listen for it using `youtube-basic` as a listener, but it's only really useful for the default YouTube chat preset in the app. The JSON schema for this event is as follows
+
+```json
+{
+    "listener": "youtube-basic",
+    "event": {
+        "type": "message",
+        "html": "<yt-message-renderer-..> ..."
+    }
+}
+```
