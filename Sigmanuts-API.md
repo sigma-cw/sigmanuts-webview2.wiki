@@ -2,7 +2,7 @@ This page will go over some technical parts of the app.
 
 # How does it work?
 
-Sigmanuts is a .NET Core 3.1 app, build with WebView WPF. We will call the frontend simply Sigmanuts, and the backend Sigmanuts API. Let's talk about the frontend first.
+Sigmanuts is a .NET Core 3.1 app, built with WebView WPF. We will call the frontend simply Sigmanuts, and the backend Sigmanuts API. Let's talk about the frontend first.
 
 ## Sigmanuts
 
